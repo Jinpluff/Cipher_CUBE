@@ -1,0 +1,53 @@
+<deck version="0.8">
+	<meta>
+		<game>FECipher0</game>
+	</meta>
+	<superzone name="Deck">
+		<card><name id="PBM-009">Pack Battles #2: Main Character Marker Card</name><set>PBM</set></card>
+		<card><name id="PBM-009">Pack Battles #2: Main Character Marker Card</name><set>PBM</set></card>
+		<card><name id="PBM-009">Pack Battles #2: Main Character Marker Card</name><set>PBM</set></card>
+		<card><name id="PBM-009">Pack Battles #2: Main Character Marker Card</name><set>PBM</set></card>
+		<card><name id="S10-001ST_SAMPLE">Lyn, Myrmidon of the Earth and Sky</name><set>S10</set></card>
+		<card><name id="B13-021HN_SAMPLE">Guy, Burgeoning Talent</name><set>B13</set></card>
+		<card><name id="B13-027R_SAMPLE">Ninian, A Fateful Encounter</name><set>B13</set></card>
+		<card><name id="B13-020N_SAMPLE">Hector, Vibrant Man of Steel</name><set>B13</set></card>
+		<card><name id="B13-011N_SAMPLE">Dorcas, Family-Loving Fighter</name><set>B13</set></card>
+		<card><name id="S10-003ST_SAMPLE">Florina, Kind Wings of Closeness</name><set>S10</set></card>
+		<card><name id="B13-007N_SAMPLE">Florina, Journeying With Her Close Friend</name><set>B13</set></card>
+		<card><name id="B16-010N_SAMPLE">Shanna, Pegasus Knight of the Mercenaries</name><set>B16</set></card>
+		<card><name id="S07-004ST_SAMPLE">Shanna, Sprightly Flier</name><set>S07</set></card>
+		<card><name id="S10-004ST_SAMPLE">Erk, Mage-In-Training</name><set>S10</set></card>
+		<card><name id="B21-087N_SAMPLE">Juno, Motherly Knight Sister</name><set>B21</set></card>
+		<card><name id="B21-086HN_SAMPLE">Juno, For a World Without War</name><set>B21</set></card>
+		<card><name id="B05-039N_SAMPLE">Thea, Stormy Flier</name><set>B05</set></card>
+		<card><name id="B07-036N_SAMPLE">Fiora, Wing-borne Warrior</name><set>B07</set></card>
+		<card><name id="B13-040N_SAMPLE">Farina, Pegasus Knight of the 3rd Wing</name><set>B13</set></card>
+		<card><name id="B05-024HN_SAMPLE">Chad, Lycian Wildcat</name><set>B05</set></card>
+		<card><name id="B07-047R_SAMPLE">Ursula, Ruthless Blue Crow</name><set>B07</set></card>
+		<card><name id="B07-046HN_SAMPLE">Linus, Gruff Mad Dog</name><set>B07</set></card>
+		<card><name id="B09-070N_SAMPLE">Zeed, Commander of the Zeed Wyverns</name><set>B09</set></card>
+		<card><name id="B11-015N_SAMPLE">Colm, Good-Natured Thief</name><set>B11</set></card>
+		<card><name id="B13-015N_SAMPLE">Matthew, Cheerful Spy</name><set>B13</set></card>
+		<card><name id="B13-013N_SAMPLE">Serra, Sweet, Helpless (?) Little Cleric</name><set>B13</set></card>
+		<card><name id="B13-005ST_SAMPLE">Lyn, Swordswoman of the Lorca Tribe+</name><set>B13</set></card>
+		<card><name id="B13-003ST_SAMPLE">Eliwood, Crimson-Haired Lordling+</name><set>B13</set></card>
+		<card><name id="S10-002ST_SAMPLE">Eliwood, Blazing Sovereign</name><set>S10</set></card>
+		<card><name id="B13-017ST_SAMPLE">Lowen, Roiling Blood of a Chef+</name><set>B13</set></card>
+		<card><name id="B13-018ST_SAMPLE">Lowen, Food-Fixated Journeyman Knight+</name><set>B13</set></card>
+		<card><name id="B13-008ST_SAMPLE">Wil, Archer Without Equal+</name><set>B13</set></card>
+		<card><name id="B13-009ST_SAMPLE">Wil, Traveling Archer+</name><set>B13</set></card>
+		<card><name id="B13-031R_SAMPLE">Louise, Bow of Boundless Love</name><set>B13</set></card>
+		<card><name id="B13-032ST_SAMPLE">Louise, Prospective Fiancee of Reglay+</name><set>B13</set></card>
+		<card><name id="B13-029R_SAMPLE">Pent, The Living Legends&apos; Disciple</name><set>B13</set></card>
+		<card><name id="B13-030ST_SAMPLE">Pent, Young Marquess of Reglay+</name><set>B13</set></card>
+		<card><name id="B13-010HN_SAMPLE">Dorcas, Serene Grand Axe</name><set>B13</set></card>
+		<card><name id="B13-046HN_SAMPLE">Nergal, Man Experiencing the Forbidden</name><set>B13</set></card>
+		<card><name id="B13-036N_SAMPLE">Vaida, Flying Fang</name><set>B13</set></card>
+		<card><name id="B13-035HN_SAMPLE">Vaida, Wyrmsfang General</name><set>B13</set></card>
+		<card><name id="B16-032N_SAMPLE">Fae, Dragon Girl from the Hidden Village</name><set>B16</set></card>
+		<card><name id="B21-088HN_SAMPLE">Murdock, The Kingdom&apos;s Mightiest General</name><set>B21</set></card>
+	</superzone>
+	<superzone name="MC">
+		<card><name id="PBM-009">Pack Battles #2: Main Character Marker Card</name><set>PBM</set></card>
+	</superzone>
+</deck>

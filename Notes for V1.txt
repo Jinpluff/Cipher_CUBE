@@ -1,0 +1,16 @@
+This version is made for 2 players
+Players start with a starter deck and make a 40 cards deck each draft
+Cards are drafted by 10 , then by 5 for each rounds, making a total of 7 rounds
+After each draft phase, there is a match
+
+I tried to create 4 archetypes :
+- Opponent top-deck / Fail support
+- Stack
+- Wyvern
+- Fliers
+
+After the testing, we concluded that :
+- Fliers are build as the triangle attack archetype and doesn't seems worth it.
+- The starter deck was build with an error, there is 45 cards instead of 40.
+- The starter deck should have mostly low power cards that represent each archetypes and basic cards like priests, armor ect...
+- That was a lot of fun
